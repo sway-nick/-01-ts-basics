@@ -3,15 +3,15 @@ type Product = {
   title: string;
 };
 
-const usernames: string[] = ["alice", "bob", "charlie"];
+const usernames: string[] = ['alice', 'bob', 'charlie'];
 
 const ratings: number[] = [4.5, 3.8, 5];
 
 const products: Product[] = [
-  { id: 1, title: "Phone" },
-  { id: 2, title: "Laptop" },
+  { id: 1, title: 'Phone' },
+  { id: 2, title: 'Laptop' },
 ];
 
-console.log("Usernames:", usernames);
-console.log("Ratings:", ratings);
-console.log("Products:", products);
+console.log('Usernames:', usernames);
+console.log('Ratings:', ratings);
+console.log('Products:', products);

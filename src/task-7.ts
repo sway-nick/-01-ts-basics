@@ -1,7 +1,4 @@
-function processOrder(
-  orderId: number,
-  onComplete: (id: number) => void,
-): void {
+function processOrder(orderId: number, onComplete: (id: number) => void): void {
   console.log(`Processing order ${orderId}...`);
   onComplete(orderId);
 }

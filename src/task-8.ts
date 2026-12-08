@@ -5,7 +5,7 @@ type Post = {
 };
 
 async function fetchPosts(): Promise<Post[]> {
-  const res = await fetch("https://jsonplaceholder.typicode.com/posts");
+  const res = await fetch('https://jsonplaceholder.typicode.com/posts');
 
   if (!res.ok) {
     throw new Error(`Failed to load posts: ${res.status}`);
